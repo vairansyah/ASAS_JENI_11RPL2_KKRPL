@@ -1,3 +1,7 @@
+## Desain UI/UX & Prototype Figma (PPLG - Web Profil & Informasi Jurusan)
+- [Lihat File Desain Figma](https://www.figma.com/design/IlxOpJysjh0CG5HwPBHZxS/Untitled?node-id=0-1&t=p7m7hIrEjctdOdha-1)
+- [Coba Prototype Interaktif](https://www.figma.com/proto/IlxOpJysjh0CG5HwPBHZxS/Untitled?node-id=1-8&p=f&t=FGCftHRJYLAnXov8-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A8)
+- File cadangan lokal: `figmajeni.fig`
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
